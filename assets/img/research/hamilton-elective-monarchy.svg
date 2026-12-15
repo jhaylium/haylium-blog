@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="630" fill="#2a1d4f"/>
+  <rect y="430" width="1200" height="200" fill="#34265f"/>
+  <g fill="none" stroke="#b9a6f0" stroke-width="3" opacity="0.6">
+    <path d="M900 400 L920 300 L960 350 L990 280 L1020 350 L1060 300 L1080 400 Z"/>
+    <line x1="900" y1="420" x2="1080" y2="420"/>
+    <circle cx="920" cy="292" r="7"/><circle cx="990" cy="272" r="7"/><circle cx="1060" cy="292" r="7"/>
+  </g>
+  <text x="80" y="120" fill="#b9a6f0" font-size="30" letter-spacing="4">RESEARCH BRIEF</text>
+  <text x="80" y="210" fill="#ffffff" font-size="76" font-weight="700">Hamilton's</text>
+  <text x="80" y="295" fill="#ffffff" font-size="76" font-weight="700">"Elective Monarchy"</text>
+  <text x="80" y="350" fill="#e6e0f7" font-size="30">The June 18, 1787 speech and the charge that followed him</text>
+  <text x="80" y="520" fill="#e6e0f7" font-size="26">Plan, sources, reactions, legacy in the Constitution</text>
+</svg>
