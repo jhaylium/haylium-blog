@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="630" fill="#2a1d4f"/>
+  <rect y="430" width="1200" height="200" fill="#34265f"/>
+  <g fill="none" stroke="#b9a6f0" stroke-width="3" opacity="0.65">
+    <rect x="900" y="250" width="70" height="140" rx="4"/>
+    <rect x="985" y="250" width="70" height="140" rx="4"/>
+    <rect x="1070" y="250" width="70" height="140" rx="4"/>
+    <path d="M890 250 L1020 190 L1150 250 Z"/>
+    <line x1="885" y1="405" x2="1155" y2="405"/>
+  </g>
+  <text x="80" y="120" fill="#b9a6f0" font-size="30" letter-spacing="4">RESEARCH BRIEF</text>
+  <text x="80" y="210" fill="#ffffff" font-size="72" font-weight="700">From the Virginia Plan</text>
+  <text x="80" y="292" fill="#ffffff" font-size="72" font-weight="700">to the Constitution</text>
+  <text x="80" y="350" fill="#e6e0f7" font-size="30">Philadelphia, May 25 – September 17, 1787</text>
+  <text x="80" y="520" fill="#e6e0f7" font-size="26">The players, the votes, and the deals that built the government</text>
+</svg>
